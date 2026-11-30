@@ -1,0 +1,2 @@
+# BIG BRO backend uses only the Python standard library (Python 3.10+).
+# Nothing to install. Optional Gemini support uses urllib, also stdlib.

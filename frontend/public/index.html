@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BIG BRO – Student Opportunity Assistant</title>
+<link rel="icon" href="/favicon.ico" />
+<link rel="manifest" href="/manifest.json" />
+<link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+<div class="app">
+
+  <!-- LOGIN -->
+  <div id="login" class="card">
+    <h1>BIG BRO</h1>
+    <p style="color:var(--muted);margin-bottom:16px">Student Opportunity & Safety Assistant (Telugu/Hindi/Urdu/English)</p>
+    <input id="username" placeholder="Username (any)" />
+    <input id="password" type="password" placeholder="Password (any)" />
+    <button onclick="doLogin()">Login</button>
+    <p class="hint">Demo: any username/password works. No secret keys required.</p>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="app" class="hidden">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h1>BIG BRO</h1>
+        <div class="row">
+          <label for="langSelect">Language:</label>
+          <select id="langSelect" onchange="changeLang(this.value)" style="width:auto;min-width:140px">
+            <option value="en">English</option>
+            <option value="hi">Hindi</option>
+            <option value="te">Telugu</option>
+            <option value="ur">Urdu</option>
+          </select>
+          <span id="userLabel" class="badge blue"></span>
+          <button class="secondary" onclick="logout()">Logout</button>
+        </div>
+      </div>
+      <p style="color:var(--muted)">Voice-first guidance for scholarships, exams, and opportunities.</p>
+    </div>
+
+    <!-- VOICE ASSISTANT -->
+    <div class="card">
+      <h2>🎤 Voice Assistant</h2>
+      <p style="color:var(--muted)">Ask about scholarships, exams (MPC/BiPC/Commerce/Arts), or opportunities.</p>
+      <div class="row">
+        <button id="micBtn" onclick="toggleMic()">Start Listening</button>
+        <button class="secondary" onclick="testMic()">Test Mic</button>
+      </div>
+      <span id="micStatus" style="color:var(--muted);display:block;margin-top:6px"></span>
+      <div class="chat" id="chat"></div>
+      <div class="row">
+        <input id="textInput" placeholder="Or type your question..." />
+        <button onclick="sendText()">Send</button>
+      </div>
+      <p class="hint">⚠️ Mic needs localhost/https. AI replies are text-first; click 🔊 to hear.</p>
+    </div>
+
+    <!-- SCHOLARSHIP SEARCH + APPLICATION PROCESS -->
+    <div class="card">
+      <h2>🎓 Scholarship & Scheme Search + Application Process</h2>
+      <input id="schQuery" placeholder="Search by name, eligibility, state, category..." oninput="filterSch()" />
+      <div class="row" style="margin-bottom:8px">
+        <select id="schFilter" onchange="filterSch()" style="width:auto;min-width:160px">
+          <option value="all">All Categories</option>
+          <option value="sc">SC/ST</option>
+          <option value="obc">OBC/EBC</option>
+          <option value="minority">Minority</option>
+          <option value="girl">Girls/Women</option>
+          <option value="merit">Merit-based</option>
+          <option value="state">State-specific</option>
+        </select>
+        <select id="schState" onchange="filterSch()" style="width:auto;min-width:160px">
+          <option value="all">All States</option>
+          <option value="All India">All India</option>
+          <option value="Telangana">Telangana</option>
+          <option value="Andhra Pradesh">Andhra Pradesh</option>
+          <option value="Uttar Pradesh">Uttar Pradesh</option>
+          <option value="Karnataka">Karnataka</option>
+          <option value="Maharashtra">Maharashtra</option>
+        </select>
+      </div>
+      <div id="schList"></div>
+    </div>
+
+    <!-- APPLICATION TRACKER -->
+    <div class="card">
+      <h2>📋 My Applications Tracker</h2>
+      <div id="trackerList"></div>
+      <p class="hint">Applications you start are tracked here. Status updates manually for demo.</p>
+    </div>
+  </div>
+</div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button class="close-btn" onclick="closeModal()">✕ Close</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

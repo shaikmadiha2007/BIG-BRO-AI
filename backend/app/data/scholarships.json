@@ -1,0 +1,347 @@
+[
+ {
+  "id": "nsp-postmatric",
+  "name": "NSP Post-Matric Scholarship",
+  "elig": "SC/ST/OBC/Minority, Class 11+",
+  "amount": "Up to ₹1,200/mo",
+  "deadline": "31 Oct 2025",
+  "state": "All India",
+  "cat": "sc",
+  "portal": "https://scholarships.gov.in",
+  "portalName": "National Scholarship Portal (NSP)",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Caste Certificate",
+   "Previous Marksheet",
+   "Bank Passbook",
+   "Passport Photo"
+  ],
+  "steps": [
+   "Visit scholarships.gov.in and click \"New Registration\"",
+   "Register with Aadhaar number, name, DOB, mobile, email",
+   "Login with application ID and password",
+   "Select \"Post-Matric Scholarship\" scheme",
+   "Fill academic details (institution, course, year)",
+   "Upload documents: Aadhaar, income cert, caste cert, marksheet, bank passbook",
+   "Submit and note Application ID for tracking",
+   "Track status on NSP portal under \"Track Application\""
+  ],
+  "eligibility": "Family income ≤ ₹2.5 Lakh/year, SC/ST/OBC/Minority category, studying in recognized institution",
+  "kw": [
+   "nsp",
+   "post matric",
+   "post-matric",
+   "national scholarship"
+  ]
+ },
+ {
+  "id": "pm-yasasvi",
+  "name": "PM YASASVI (Young Achievers)",
+  "elig": "OBC/EBC/DNT, Class 9-12",
+  "amount": "Up to ₹1,25,000",
+  "deadline": "30 Sep 2025",
+  "state": "All India",
+  "cat": "obc",
+  "portal": "https://yet.nta.ac.in",
+  "portalName": "NTA YASASVI Portal",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Caste Certificate",
+   "Marksheet (Class 8/10)",
+   "Bank Passbook",
+   "Photo"
+  ],
+  "steps": [
+   "Visit yet.nta.ac.in (NTA YASASVI portal)",
+   "Register with mobile number and email",
+   "Fill personal and academic details",
+   "Select \"PM YASASVI Scholarship\" scheme",
+   "Upload required documents (Aadhaar, income cert, caste cert, marksheet)",
+   "Pay application fee (if applicable) via online payment",
+   "Submit application and download confirmation page",
+   "Appear for YASASVI entrance exam (conducted by NTA)",
+   "Check result and merit list on portal"
+  ],
+  "eligibility": "OBC/EBC/DNT category, family income ≤ ₹2.5 Lakh, studying Class 9-12 in govt/aided school",
+  "kw": [
+   "yasasvi",
+   "pm yasasvi",
+   "young achievers"
+  ]
+ },
+ {
+  "id": "inspire",
+  "name": "Inspire Scholarship (DST)",
+  "elig": "Top 1% in Class 12 Science",
+  "amount": "₹80,000/yr",
+  "deadline": "31 Dec 2025",
+  "state": "All India",
+  "cat": "merit",
+  "portal": "https://online-inspire.gov.in",
+  "portalName": "Inspire Portal (DST)",
+  "docs": [
+   "Class 12 Marksheet",
+   "Aadhaar Card",
+   "Bank Passbook",
+   "Institution Certificate",
+   "Photo"
+  ],
+  "steps": [
+   "Visit online-inspire.gov.in",
+   "Register as new user with email and mobile",
+   "Select \"Inspire Scholarship for Higher Education (SHE)\"",
+   "Fill academic details (Class 12 marks, board, rank)",
+   "Upload Class 12 marksheet, Aadhaar, bank passbook",
+   "Get institution verification (college must verify)",
+   "Submit application before deadline",
+   "Track status on portal dashboard"
+  ],
+  "eligibility": "Top 1% in Class 12 (Science stream), pursuing B.Sc/M.Sc in Natural/Basic Sciences",
+  "kw": [
+   "inspire",
+   "dst",
+   "science scholarship"
+  ]
+ },
+ {
+  "id": "pragati",
+  "name": "AICTE Pragati (Girls)",
+  "elig": "Girls in AICTE approved tech courses",
+  "amount": "₹50,000/yr",
+  "deadline": "30 Nov 2025",
+  "state": "All India",
+  "cat": "girl",
+  "portal": "https://www.aicte-india.org/schemes/students-development-schemes",
+  "portalName": "AICTE Portal",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Admission Letter",
+   "Fee Receipt",
+   "Bank Passbook",
+   "Photo",
+   "Marksheet"
+  ],
+  "steps": [
+   "Visit AICTE portal (aicte-india.org)",
+   "Register and login",
+   "Select \"Pragati Scholarship for Girls\" scheme",
+   "Fill personal, academic, and institution details",
+   "Upload documents: Aadhaar, income cert, admission letter, fee receipt, bank passbook, marksheet",
+   "Submit application",
+   "Track via AICTE portal dashboard"
+  ],
+  "eligibility": "Girl student in AICTE-approved technical degree/diploma, family income ≤ ₹8 Lakh/year",
+  "kw": [
+   "pragati",
+   "aicte",
+   "girls scholarship"
+  ]
+ },
+ {
+  "id": "begum-hazrat",
+  "name": "Begum Hazrat Mahal (Minority Girls)",
+  "elig": "Minority girls Class 9-12",
+  "amount": "Up to ₹12,000",
+  "deadline": "31 Oct 2025",
+  "state": "All India",
+  "cat": "minority",
+  "portal": "https://scholarships.gov.in",
+  "portalName": "National Scholarship Portal (NSP)",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Minority Certificate",
+   "Marksheet",
+   "Bank Passbook",
+   "Photo"
+  ],
+  "steps": [
+   "Visit scholarships.gov.in",
+   "Register and login",
+   "Select \"Begum Hazrat Mahal National Scholarship\" scheme",
+   "Fill personal and academic details",
+   "Upload documents: Aadhaar, income cert, minority cert, marksheet, bank passbook",
+   "Submit and note Application ID",
+   "Track status on NSP portal"
+  ],
+  "eligibility": "Minority girl student (Muslim/Sikh/Christian/Buddhist/Parsi), Class 9-12, family income ≤ ₹2 Lakh",
+  "kw": [
+   "begum hazrat",
+   "hazrat mahal",
+   "minority girls"
+  ]
+ },
+ {
+  "id": "ts-epass",
+  "name": "Telangana ePASS (Post-Matric)",
+  "elig": "Telangana residents, SC/ST/BC/EBC/Minority",
+  "amount": "Full fee + maintenance",
+  "deadline": "30 Sep 2025",
+  "state": "Telangana",
+  "cat": "state",
+  "portal": "https://telanganaepass.cgg.gov.in",
+  "portalName": "Telangana ePASS Portal",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Caste Certificate",
+   "Residence Proof",
+   "Bank Passbook",
+   "Marksheet",
+   "Fee Receipt"
+  ],
+  "steps": [
+   "Visit telanganaepass.cgg.gov.in",
+   "Click \"Student Registration\" and register with Aadhaar",
+   "Login with credentials",
+   "Select \"Post-Matric Scholarship\"",
+   "Fill academic and personal details",
+   "Upload documents: Aadhaar, income cert, caste cert, residence proof, bank passbook, fee receipt",
+   "Submit application",
+   "Track status on ePASS portal dashboard"
+  ],
+  "eligibility": "Telangana domicile, SC/ST/BC/EBC/Minority, studying post-matric in recognized institution",
+  "kw": [
+   "telangana epass",
+   "epass",
+   "telangana"
+  ]
+ },
+ {
+  "id": "up-postmatric",
+  "name": "UP Post-Matric (SC/ST)",
+  "elig": "UP residents, SC/ST",
+  "amount": "Full fee + maintenance",
+  "deadline": "30 Nov 2025",
+  "state": "Uttar Pradesh",
+  "cat": "state",
+  "portal": "https://scholarship.up.gov.in",
+  "portalName": "UP Scholarship Portal",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Caste Certificate",
+   "Residence Proof",
+   "Bank Passbook",
+   "Marksheet",
+   "Fee Receipt"
+  ],
+  "steps": [
+   "Visit scholarship.up.gov.in",
+   "Register as new student",
+   "Login with credentials",
+   "Select \"Post-Matric Scholarship (SC/ST)\"",
+   "Fill personal, academic, and institution details",
+   "Upload required documents",
+   "Submit and print application form",
+   "Get institution verification",
+   "Track status on portal"
+  ],
+  "eligibility": "UP domicile, SC/ST category, studying post-matric",
+  "kw": [
+   "up post matric",
+   "uttar pradesh",
+   "up scholarship"
+  ]
+ },
+ {
+  "id": "ka-vidyasiri",
+  "name": "Karnataka Vidyasiri",
+  "elig": "Karnataka students",
+  "amount": "Up to ₹25,000",
+  "deadline": "30 Sep 2025",
+  "state": "Karnataka",
+  "cat": "state",
+  "portal": "https://vidyashiri.karnataka.gov.in",
+  "portalName": "Karnataka Vidyasiri Portal",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Residence Proof",
+   "Bank Passbook",
+   "Marksheet",
+   "Fee Receipt"
+  ],
+  "steps": [
+   "Visit vidyashiri.karnataka.gov.in",
+   "Register and login",
+   "Select scholarship scheme",
+   "Fill personal and academic details",
+   "Upload documents",
+   "Submit application",
+   "Track status on portal"
+  ],
+  "eligibility": "Karnataka domicile, various categories, studying in recognized institution",
+  "kw": [
+   "vidyasiri",
+   "karnataka"
+  ]
+ },
+ {
+  "id": "nsp-prematric",
+  "name": "NSP Pre-Matric Scholarship",
+  "elig": "SC/ST/OBC/Minority, Class 1-10",
+  "amount": "Up to ₹1,000/mo",
+  "deadline": "31 Oct 2025",
+  "state": "All India",
+  "cat": "sc",
+  "portal": "https://scholarships.gov.in",
+  "portalName": "National Scholarship Portal (NSP)",
+  "docs": [
+   "Aadhaar Card",
+   "Income Certificate",
+   "Caste Certificate",
+   "Marksheet",
+   "Bank Passbook (parent)",
+   "Photo"
+  ],
+  "steps": [
+   "Visit scholarships.gov.in",
+   "Register with Aadhaar",
+   "Login and select \"Pre-Matric Scholarship\"",
+   "Fill details",
+   "Upload documents",
+   "Submit and track"
+  ],
+  "eligibility": "SC/ST/OBC/Minority, Class 1-10, family income ≤ ₹2.5 Lakh",
+  "kw": [
+   "pre matric",
+   "pre-matric",
+   "nsp pre"
+  ]
+ },
+ {
+  "id": "central-sector",
+  "name": "Central Sector Scheme",
+  "elig": "Top 20% in Class 12, merit",
+  "amount": "₹10,000-20,000/yr",
+  "deadline": "31 Oct 2025",
+  "state": "All India",
+  "cat": "merit",
+  "portal": "https://scholarships.gov.in",
+  "portalName": "National Scholarship Portal (NSP)",
+  "docs": [
+   "Class 12 Marksheet",
+   "Aadhaar Card",
+   "Income Certificate",
+   "Bank Passbook",
+   "Institution Certificate"
+  ],
+  "steps": [
+   "Visit scholarships.gov.in",
+   "Register and login",
+   "Select \"Central Sector Scheme of Scholarships\"",
+   "Fill academic details (Class 12 marks, percentile)",
+   "Upload documents",
+   "Submit and track"
+  ],
+  "eligibility": "Top 20% in Class 12 board exam, family income ≤ ₹8 Lakh, pursuing UG/PG",
+  "kw": [
+   "central sector",
+   "central sector scheme"
+  ]
+ }
+]

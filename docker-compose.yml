@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      DB_PATH: /data/bigbro.db
+      # Optional. Leave empty: app still starts, assistant shows "key not set" for open-ended questions.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    volumes:
+      - bigbro-data:/data
+    restart: unless-stopped
+
+volumes:
+  bigbro-data:

@@ -1,0 +1,38 @@
+{
+ "mpc": {
+  "en": "After MPC you can appear for: JEE Main/Advanced (IITs/NITs), EAPCET (Telangana/AP), BITSAT, VITEEE, SRMJEEE, COMEDK, Manipal MET, state counselling. Focus on PCM + mock tests. Also B.Tech, B.Sc, NDA (Defence), Merchant Navy.",
+  "hi": "MPC ke baad tu ye exams de sakta hai: JEE Main/Advanced (IIT/NIT), EAPCET (Telangana/AP), BITSAT, VITEEE, SRMJEEE, COMEDK, Manipal MET, state counselling. PCM strong kar aur mock tests de. B.Tech, B.Sc, NDA (Defence), Merchant Navy bhi options hain.",
+  "te": "MPC tarvata nuvu ee exams rayavachu: JEE Main/Advanced (IIT/NIT), EAPCET (Telangana/AP), BITSAT, VITEEE, SRMJEEE, COMEDK, Manipal MET, state counselling. PCM strong cheyandi, mock tests practice cheyandi. B.Tech, B.Sc, NDA (Defence), Merchant Navy kuda options.",
+  "ur": "MPC ke baad tu ye exams de sakta hai: JEE Main/Advanced (IIT/NIT), EAPCET (Telangana/AP), BITSAT, VITEEE, SRMJEEE, COMEDK, Manipal MET, state counselling. PCM strong kar aur mock tests de. B.Tech, B.Sc, NDA (Defence), Merchant Navy bhi options hain."
+ },
+ "bipc": {
+  "en": "After BiPC: NEET (MBBS/BDS/BAMS/BHMS), EAPCET (Pharmacy/Agriculture), AIIMS, JIPMER, state medical counselling. Also B.Sc Nursing, Biotech, Forensic Science, Paramedical.",
+  "hi": "BiPC ke baad: NEET (MBBS/BDS/BAMS/BHMS), EAPCET (Pharmacy/Agriculture), AIIMS, JIPMER, state medical counselling. B.Sc Nursing, Biotech, Forensic Science, Paramedical bhi kar sakta hai.",
+  "te": "BiPC tarvata: NEET (MBBS/BDS/BAMS/BHMS), EAPCET (Pharmacy/Agriculture), AIIMS, JIPMER, state medical counselling. B.Sc Nursing, Biotech, Forensic Science, Paramedical kuda cheyavachu.",
+  "ur": "BiPC ke baad: NEET (MBBS/BDS/BAMS/BHMS), EAPCET (Pharmacy/Agriculture), AIIMS, JIPMER, state medical counselling. B.Sc Nursing, Biotech, Forensic Science, Paramedical bhi kar sakta hai."
+ },
+ "commerce": {
+  "en": "After Commerce: CA Foundation, CUET (B.Com/BBA), CLAT (Law), IPMAT (IIM), CS, CMA, Banking exams, SSC CGL, State PSC. Also BBA, B.Com, Economics.",
+  "hi": "Commerce ke baad: CA Foundation, CUET (B.Com/BBA), CLAT (Law), IPMAT (IIM), CS, CMA, Banking exams, SSC CGL, State PSC. BBA, B.Com, Economics bhi kar sakta hai.",
+  "te": "Commerce tarvata: CA Foundation, CUET (B.Com/BBA), CLAT (Law), IPMAT (IIM), CS, CMA, Banking exams, SSC CGL, State PSC. BBA, B.Com, Economics kuda cheyavachu.",
+  "ur": "Commerce ke baad: CA Foundation, CUET (B.Com/BBA), CLAT (Law), IPMAT (IIM), CS, CMA, Banking exams, SSC CGL, State PSC. BBA, B.Com, Economics bhi kar sakta hai."
+ },
+ "arts": {
+  "en": "After Arts/Humanities: UPSC, SSC, State PSC, CUET (BA/BSW/BJMC), CLAT (Law), NDA, Hotel Management, Design (NID/NIFT), Journalism.",
+  "hi": "Arts/Humanities ke baad: UPSC, SSC, State PSC, CUET (BA/BSW/BJMC), CLAT (Law), NDA, Hotel Management, Design (NID/NIFT), Journalism.",
+  "te": "Arts/Humanities tarvata: UPSC, SSC, State PSC, CUET (BA/BSW/BJMC), CLAT (Law), NDA, Hotel Management, Design (NID/NIFT), Journalism.",
+  "ur": "Arts/Humanities ke baad: UPSC, SSC, State PSC, CUET (BA/BSW/BJMC), CLAT (Law), NDA, Hotel Management, Design (NID/NIFT), Journalism."
+ },
+ "scholarship": {
+  "en": "Top scholarships: NSP Post-Matric, PM YASASVI, Inspire (Science), AICTE Pragati (Girls), Begum Hazrat Mahal (Minority girls), state merit. Apply via scholarships.gov.in. Need: income cert, caste cert, marksheet, bank account, Aadhaar.",
+  "hi": "Top scholarships ye hain: NSP Post-Matric, PM YASASVI, Inspire (Science), AICTE Pragati (Girls), Begum Hazrat Mahal (Minority girls), state merit schemes. Apply scholarships.gov.in par karo. Chahiye: income cert, caste cert, marksheet, bank account, Aadhaar.",
+  "te": "Top scholarships ivi: NSP Post-Matric, PM YASASVI, Inspire (Science), AICTE Pragati (Girls), Begum Hazrat Mahal (Minority girls), state merit schemes. scholarships.gov.in lo apply cheyandi. Kavalsinaavi: income cert, caste cert, marksheet, bank account, Aadhaar.",
+  "ur": "Top scholarships ye hain: NSP Post-Matric, PM YASASVI, Inspire (Science), AICTE Pragati (Girls), Begum Hazrat Mahal (Minority girls), state merit schemes. Apply scholarships.gov.in par karo. Chahiye: income cert, caste cert, marksheet, bank account, Aadhaar."
+ },
+ "greeting": {
+  "en": "Hi! I am BIG BRO. Ask things like \"NSP last date\", \"PM YASASVI process\", \"MPC ke baad kaunsa exam\", \"scholarship for class 12\".",
+  "hi": "Hi! Main BIG BRO hoon. Poochho jaise \"NSP ka last date\", \"PM YASASVI ka process\", \"MPC ke baad kaunsa exam\", \"class 12 ke liye scholarship\".",
+  "te": "Hi! Nenu BIG BRO. Adagandi jaise \"NSP last date\", \"PM YASASVI process\", \"MPC tarvata ye exam\", \"class 12 kosam scholarship\".",
+  "ur": "Hi! Main BIG BRO hoon. Poochho jaise \"NSP ka last date\", \"PM YASASVI ka process\", \"MPC ke baad kaunsa exam\", \"class 12 ke liye scholarship\"."
+ }
+}

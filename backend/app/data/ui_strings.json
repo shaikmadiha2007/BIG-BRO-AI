@@ -1,0 +1,32 @@
+{
+ "welcome": {
+  "en": "Hello! I am BIG BRO. Ask about scholarships, exams after MPC/BiPC/Commerce/Arts, or opportunities.",
+  "hi": "Namaste! Main BIG BRO hoon. Scholarships, MPC/BiPC/Commerce/Arts ke baad exams, ya opportunities poochho.",
+  "te": "Namaste! Nenu BIG BRO. Scholarships, MPC/BiPC/Commerce/Arts tarvata exams, leda opportunities adagandi.",
+  "ur": "Salam! Main BIG BRO hoon. Scholarships, MPC/BiPC/Commerce/Arts ke baad exams, ya opportunities poochhein."
+ },
+ "langChanged": {
+  "en": "Language set to ",
+  "hi": "Bhasha set: ",
+  "te": "Bhasha set: ",
+  "ur": "Zaban set: "
+ },
+ "listening": {
+  "en": "Listening...",
+  "hi": "Sun raha hoon...",
+  "te": "Vintunnanu...",
+  "ur": "Sun raha hoon..."
+ },
+ "notSupported": {
+  "en": "Voice not supported. Use Chrome on localhost.",
+  "hi": "Voice support nahi. Chrome + localhost use karo.",
+  "te": "Voice support ledu. Chrome + localhost vadandi.",
+  "ur": "Voice support nahi. Chrome + localhost use karo."
+ },
+ "noResult": {
+  "en": "No scholarships found. Try different keywords.",
+  "hi": "Koi scholarship nahi mila.",
+  "te": "Scholarships dorakaledu.",
+  "ur": "Koi scholarship nahi mila."
+ }
+}
